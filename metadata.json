@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Atelier",
+  "description": "Curated modern storefront for everyday design objects, audio, ceramics, and carry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
